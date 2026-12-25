@@ -1,0 +1,7 @@
+# Tested environment for fixed-seed optimization (Python 3.10.22, Windows CPU).
+# Install PyTorch CPU using the matching official wheel index if needed.
+torch==2.14.1
+gymnasium[box2d]==1.4.0
+numpy==2.2.6
+pygame==2.5.8
+matplotlib==3.10.9
